@@ -3,7 +3,9 @@
 Needle & Noise is a modern vinyl record marketplace made for music lovers and collectors. Explore rare records, discover timeless classics, and build your personal collection with a smooth and stylish experience.
 
 ---
+Live link - https://yashhh710.github.io/Needle-Noise/
 
+---
 ## ✨ Features
 
 - Browse vinyl collections by genre
